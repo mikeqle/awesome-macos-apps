@@ -40,6 +40,7 @@ Last reviewed: 2026-10-25 · [What changed](CHANGELOG.md)
 - [Keyboard Maestro](https://www.keyboardmaestro.com/) - Macros triggered by hotkeys, typed strings, menus, devices and more.
 - [KeyCastr](https://github.com/keycastr/keycastr) - Show your keystrokes on screen for demos and recordings. 🆓 [🔓](https://github.com/keycastr/keycastr)
 - [Super Shortcuts](https://supershortcuts.com/) - Hold a Super key like Caps Lock and each key runs a shortcut for the app or website you're in. 🔹
+- [TypeNod](https://typenod.com/) - Preview translations as you type and confirm them into the current text field using on-device translation on macOS 26+.
 
 ## Launchers
 
