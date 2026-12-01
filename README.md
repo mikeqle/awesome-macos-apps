@@ -158,6 +158,7 @@ Last reviewed: 2026-10-25 · [What changed](CHANGELOG.md)
 - [ImageOptim](https://imageoptim.com/mac) - Shrinks images losslessly and strips metadata. 🆓 [🔓](https://github.com/ImageOptim/ImageOptim)
 - [Pixelmator Pro](https://www.pixelmator.com/pro/) - Image editor with layers, vector tools and machine-learning features.
 - [Sketch](https://www.sketch.com/) - Native interface design tool with symbols and libraries.
+- [XShots](https://selfark.com/xshots) - Design, localize, preview and batch-export complete app-store screenshot sets on a Mac.
 
 ## Security and Passwords
 
