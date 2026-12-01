@@ -82,6 +82,7 @@ Last reviewed: 2026-10-25 · [What changed](CHANGELOG.md)
 - [Drafts](https://getdrafts.com/) - Capture text quickly, then send it anywhere with actions. 🔹
 - [iA Writer](https://ia.net/writer) - Markdown writing app built around a distraction-free editor.
 - [Joplin](https://joplinapp.org/) - Markdown notes and to-dos with end-to-end encrypted sync. 🆓 [🔓](https://github.com/laurent22/joplin)
+- [LocArk](https://locark.com/) - Organize encrypted local Markdown notes, password records and quick captures across desktop and mobile. 🔹
 - [Logseq](https://logseq.com/) - Outliner for linked notes and journals stored as local files. 🆓 [🔓](https://github.com/logseq/logseq)
 - [MarkEdit](https://github.com/MarkEdit-app/MarkEdit) - Lightweight native Markdown editor. 🆓 [🔓](https://github.com/MarkEdit-app/MarkEdit)
 - [Obsidian](https://obsidian.md/) - Markdown knowledge base on local files, with links, graph and plugins. 🔹
