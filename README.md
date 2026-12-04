@@ -97,6 +97,7 @@ Last reviewed: 2026-10-25 · [What changed](CHANGELOG.md)
 
 ## Screenshots and Screen Recording
 
+- [CamSwitch](https://camswitch.app/) - Records the screen and multiple cameras, keeps each camera angle, and lets you edit the take by transcript.
 - [CleanShot X](https://cleanshot.com/) - Screenshots and recordings with annotation, scrolling capture and cloud links.
 - [OBS Studio](https://obsproject.com/) - Video recording and live streaming with scenes and sources. 🆓 [🔓](https://github.com/obsproject/obs-studio)
 - [Screen Studio](https://screen.studio/) - Screen recorder that adds automatic zoom and smooth cursor movement.
