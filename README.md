@@ -149,6 +149,7 @@ Last reviewed: 2026-10-25 · [What changed](CHANGELOG.md)
 - [Audio Hijack](https://rogueamoeba.com/audiohijack/) - Record and process audio from any app or device.
 - [HandBrake](https://handbrake.fr/) - Video transcoder with presets for devices and formats. 🆓 [🔓](https://github.com/HandBrake/HandBrake)
 - [IINA](https://iina.io/) - Modern video player built on mpv. 🆓 [🔓](https://github.com/iina/iina)
+- [Klakk](https://tryklakk.com/en/download/#website-mac) - Plays mechanical keyboard sounds as you type across Mac apps.
 - [SoundSource](https://rogueamoeba.com/soundsource/) - Per-app volume, output devices and audio effects from the menu bar.
 - [VLC](https://www.videolan.org/vlc/) - Media player for nearly every video and audio format. 🆓 [🔓](https://github.com/videolan/vlc)
 
