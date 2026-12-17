@@ -125,6 +125,7 @@ Last reviewed: 2026-10-25 · [What changed](CHANGELOG.md)
 
 ## Files and System Utilities
 
+- [Atlas Care Core](https://ailabz.ai/atlas-care) - Samples CPU activity, memory pressure, swap and available storage while a Mac feels slow, then explains what it measured in Terminal. 🆓 [🔓](https://github.com/AI-Labz-AI/atlas-care-core)
 - [Amphetamine](https://apps.apple.com/app/amphetamine/id937984704) - Keep your Mac awake, with triggers and schedules. 🆓
 - [AppCleaner](https://freemacsoft.net/appcleaner/) - Uninstall apps together with their leftover files. 🆓
 - [BetterDisplay](https://github.com/waydabber/BetterDisplay) - Control resolution, scaling, brightness and virtual displays. 🔹
