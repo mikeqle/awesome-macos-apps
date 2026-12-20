@@ -85,6 +85,7 @@ Last reviewed: 2026-10-25 · [What changed](CHANGELOG.md)
 - [Logseq](https://logseq.com/) - Outliner for linked notes and journals stored as local files. 🆓 [🔓](https://github.com/logseq/logseq)
 - [MarkEdit](https://github.com/MarkEdit-app/MarkEdit) - Lightweight native Markdown editor. 🆓 [🔓](https://github.com/MarkEdit-app/MarkEdit)
 - [Obsidian](https://obsidian.md/) - Markdown knowledge base on local files, with links, graph and plugins. 🔹
+- [ReMynd](https://remyndai.com/) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support. 🔹
 - [Typora](https://typora.io/) - Markdown editor that renders as you type.
 - [Ulysses](https://ulysses.app/) - Writing app for long texts, with a library and publishing.
 
