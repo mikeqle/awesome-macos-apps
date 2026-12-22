@@ -105,6 +105,7 @@ Last reviewed: 2026-10-25 · [What changed](CHANGELOG.md)
 ## Developer Tools
 
 - [Dash](https://kapeli.com/dash) - Offline API documentation browser and snippet manager. 🔹
+- [DevBeacon](https://www.cottonanddickens.com/devbeacon/) - Monitors AI coding agents such as Claude Code and Codex in the MacBook notch or menu bar, with interactive approvals and a free iPhone companion.
 - [Fork](https://git-fork.com/) - Git client with a fast commit graph, interactive rebase and merge tool.
 - [GitHub Desktop](https://desktop.github.com/) - GitHub's Git client for commits, branches and pull requests. 🆓 [🔓](https://github.com/desktop/desktop)
 - [Homebrew](https://brew.sh/) - Package manager for command-line tools and apps. 🆓 [🔓](https://github.com/Homebrew/brew)
