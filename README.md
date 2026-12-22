@@ -130,6 +130,7 @@ Last reviewed: 2026-10-25 · [What changed](CHANGELOG.md)
 - [BetterDisplay](https://github.com/waydabber/BetterDisplay) - Control resolution, scaling, brightness and virtual displays. 🔹
 - [ForkLift](https://binarynights.com/) - Dual-pane file manager with remote connections and sync.
 - [Hazel](https://www.noodlesoft.com/) - Rules that file, rename and clean up folders automatically.
+- [Idle Tidy](https://www.cottonanddickens.com/idletidy/) - Hides or gently quits idle apps on per-app timers from the menu bar without Accessibility permissions, with an activity log and one-click undo.
 - [Keka](https://www.keka.io/) - Archiver for 7z, zip, rar and other formats. 🆓 [🔓](https://github.com/aonez/Keka)
 - [Latest](https://max.codes/latest/) - Shows which installed apps have updates. 🆓 [🔓](https://github.com/mangerlahn/Latest)
 - [MonitorControl](https://github.com/MonitorControl/MonitorControl) - Brightness and volume keys for external displays. 🆓 [🔓](https://github.com/MonitorControl/MonitorControl)
