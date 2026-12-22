@@ -39,6 +39,7 @@ Last reviewed: 2026-10-25 · [What changed](CHANGELOG.md)
 - [Karabiner-Elements](https://karabiner-elements.pqrs.org/) - Remap any key and build complex modifications with rules. 🆓 [🔓](https://github.com/pqrs-org/Karabiner-Elements)
 - [Keyboard Maestro](https://www.keyboardmaestro.com/) - Macros triggered by hotkeys, typed strings, menus, devices and more.
 - [KeyCastr](https://github.com/keycastr/keycastr) - Show your keystrokes on screen for demos and recordings. 🆓 [🔓](https://github.com/keycastr/keycastr)
+- [Linkano](https://www.cottonanddickens.com/linkano/) - Creates durable, rename-proof linkano:// and Markdown links with automatic two-way backlinks across Finder files, emails, web pages, and notes.
 - [Super Shortcuts](https://supershortcuts.com/) - Hold a Super key like Caps Lock and each key runs a shortcut for the app or website you're in. 🔹
 
 ## Launchers
