@@ -168,6 +168,7 @@ Last reviewed: 2026-10-25 · [What changed](CHANGELOG.md)
 
 ## Reading and RSS
 
+- [Aloud](https://aloudapp.app/) - Reads selected text, PDFs and screenshots aloud on your Mac with built-in and on-device neural voices.
 - [NetNewsWire](https://netnewswire.com/) - RSS reader with iCloud and feed-service sync. 🆓 [🔓](https://github.com/Ranchero-Software/NetNewsWire)
 - [Reeder](https://reederapp.com/) - Reader for feeds, social timelines and saved links.
 
