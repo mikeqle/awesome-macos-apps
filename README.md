@@ -125,6 +125,7 @@ Last reviewed: 2026-10-25 · [What changed](CHANGELOG.md)
 
 ## Files and System Utilities
 
+- [AiBOX](https://aibox.im/) - Portable single-file installer that downloads, verifies, and configures 48 desktop AI apps on macOS. 🆓
 - [Amphetamine](https://apps.apple.com/app/amphetamine/id937984704) - Keep your Mac awake, with triggers and schedules. 🆓
 - [AppCleaner](https://freemacsoft.net/appcleaner/) - Uninstall apps together with their leftover files. 🆓
 - [BetterDisplay](https://github.com/waydabber/BetterDisplay) - Control resolution, scaling, brightness and virtual displays. 🔹
