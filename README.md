@@ -157,6 +157,7 @@ Last reviewed: 2026-10-25 · [What changed](CHANGELOG.md)
 - [Figma](https://www.figma.com/downloads/) - Collaborative interface design and prototyping. 🔹
 - [ImageOptim](https://imageoptim.com/mac) - Shrinks images losslessly and strips metadata. 🆓 [🔓](https://github.com/ImageOptim/ImageOptim)
 - [Pixelmator Pro](https://www.pixelmator.com/pro/) - Image editor with layers, vector tools and machine-learning features.
+- [Refto](https://refto.one/) - Library for images, videos, PDFs and web pages you keep as references, searchable by what a picture shows.
 - [Sketch](https://www.sketch.com/) - Native interface design tool with symbols and libraries.
 
 ## Security and Passwords
