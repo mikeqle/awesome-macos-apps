@@ -134,6 +134,7 @@ Last reviewed: 2026-10-25 · [What changed](CHANGELOG.md)
 - [Latest](https://max.codes/latest/) - Shows which installed apps have updates. 🆓 [🔓](https://github.com/mangerlahn/Latest)
 - [MonitorControl](https://github.com/MonitorControl/MonitorControl) - Brightness and volume keys for external displays. 🆓 [🔓](https://github.com/MonitorControl/MonitorControl)
 - [Mos](https://mos.caldis.me/) - Smooth scrolling and per-device scroll direction for mice. 🆓 [🔓](https://github.com/Caldis/Mos)
+- [Papack](https://papack.31tu.com) - Migrates apps plus their data to an external drive, with one-click cleanup and WeChat/QQ cache cleaning, in 14 languages. 🆓 [🔓](https://github.com/SSStingg/Papack)
 - [The Unarchiver](https://theunarchiver.com/) - Opens rar, 7z, tar and many other archive formats. 🆓
 
 ## Browsers
