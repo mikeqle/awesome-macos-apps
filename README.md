@@ -135,6 +135,7 @@ Last reviewed: 2026-10-25 · [What changed](CHANGELOG.md)
 - [MonitorControl](https://github.com/MonitorControl/MonitorControl) - Brightness and volume keys for external displays. 🆓 [🔓](https://github.com/MonitorControl/MonitorControl)
 - [Mos](https://mos.caldis.me/) - Smooth scrolling and per-device scroll direction for mice. 🆓 [🔓](https://github.com/Caldis/Mos)
 - [The Unarchiver](https://theunarchiver.com/) - Opens rar, 7z, tar and many other archive formats. 🆓
+- [Zampino](https://getzampino.com/en/) - Control your Mac from an iPhone with a trackpad, keyboard, live screen and file transfer. 🆓
 
 ## Browsers
 
