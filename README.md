@@ -132,6 +132,7 @@ Last reviewed: 2026-10-25 · [What changed](CHANGELOG.md)
 - [Hazel](https://www.noodlesoft.com/) - Rules that file, rename and clean up folders automatically.
 - [Keka](https://www.keka.io/) - Archiver for 7z, zip, rar and other formats. 🆓 [🔓](https://github.com/aonez/Keka)
 - [Latest](https://max.codes/latest/) - Shows which installed apps have updates. 🆓 [🔓](https://github.com/mangerlahn/Latest)
+- [Lo-Rain](https://lorain.app/) - Adds animated rain, snow and interactive wallpapers to the Mac desktop.
 - [MonitorControl](https://github.com/MonitorControl/MonitorControl) - Brightness and volume keys for external displays. 🆓 [🔓](https://github.com/MonitorControl/MonitorControl)
 - [Mos](https://mos.caldis.me/) - Smooth scrolling and per-device scroll direction for mice. 🆓 [🔓](https://github.com/Caldis/Mos)
 - [The Unarchiver](https://theunarchiver.com/) - Opens rar, 7z, tar and many other archive formats. 🆓
