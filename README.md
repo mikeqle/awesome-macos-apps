@@ -45,6 +45,7 @@ Last reviewed: 2026-10-25 · [What changed](CHANGELOG.md)
 
 - [Alfred](https://www.alfredapp.com/) - Launcher with search, clipboard history, snippets and workflows. 🔹
 - [LaunchBar](https://www.obdev.at/products/launchbar/) - Keyboard launcher for apps, files, contacts and actions.
+- [Magic Dock](https://magicdock.app/) - Replaces the Mac Dock with widgets, themes and workspaces for apps, files and links.
 - [Raycast](https://www.raycast.com/) - Command palette with extensions, snippets, window commands and AI. 🔹
 
 ## Window Management
